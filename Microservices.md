@@ -22,4 +22,18 @@
     3. Operational Complexity: You need a mature operations team to manage lots of services, which are being redeployed regularly.(https://martinfowler.com/articles/microservice-trade-offs.html#ops)
     
 
+### Monoliths Vs Microservices 
+
+ The majority of software systems should be built as a single monolithic application. Do pay attention to good modularity within that monolith, but don't try to separate it into separate services.
+
+The complexity that drives us to microservices can come from many sources
+ * Dealing with large teams
+ * multi-tenancy, supporting many user interaction models
+ * allowing different business functions to evolve independently
+ * scaling
+ * But the biggest factor is that of sheer size - people finding they have a monolith that's too big to modify and deploy.
+
+Here is below graph that shows analogy of monlith vs microservices productivity (sources:- https://martinfowler.com/bliki/MicroservicePremium.html ) 
+![monoliths vs microservices ](https://martinfowler.com/bliki/images/microservice-verdict/productivity.png)
+
    
