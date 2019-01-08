@@ -9,8 +9,8 @@
        (more details :- https://martinfowler.com/articles/microservice-trade-offs.html#boundaries )
        
     2. Independent Deployment: Simple services are easier to deploy, and since they are autonomous, are less likely to cause    system failures when they go wrong.(more details :- https://martinfowler.com/articles/microservice-trade-offs.html#deployment)
-    
-    3.Technology Diversity: With microservices you can mix multiple languages, development frameworks and data-storage technologies.(more details :- https://martinfowler.com/articles/microservice-trade-offs.html#diversity)
+
+    3. Technology Diversity: With microservices you can mix multiple languages, development frameworks and data-storage technologies.(more details :- https://martinfowler.com/articles/microservice-trade-offs.html#diversity)
     
  * Few Drawbacks
    
@@ -21,5 +21,5 @@
     
     3. Operational Complexity: You need a mature operations team to manage lots of services, which are being redeployed regularly.(https://martinfowler.com/articles/microservice-trade-offs.html#ops)
     
-### Monoliths Vs Microservices
+
    
