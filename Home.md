@@ -71,7 +71,7 @@ Here are give below few pointes, Which will help in designing the system ..
 
 * > **Caching**
 
-* > **Data Center /Racks/Hosts **
+* > **Data Center /Racks/Hosts**
 
 * > **CPU/Memory/hardware/Network bandwidth**
 
