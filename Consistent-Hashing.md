@@ -46,8 +46,14 @@
 
 for e.g.
    
-
+![](https://github.com/gopalkrushnapattanaik/Interview/blob/master/Screen%20Shot%202019-01-09%20at%205.45.41%20PM.png)
  
+
+By looking at the table above we can easily find out that how the hash ranges repeats to the tables indexes , this 
+can be represented easily by a Circle or Ring, called **Hash Ring** , the main advantage of this type of hashing is its elasticity nature and it successfully avoids the need of rehashing the entire table in case of a table index added or removed.
+
+
+
 
   
 
