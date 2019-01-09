@@ -1,6 +1,6 @@
 * > **Consistent Hashing**
   
-    Before dive in to deeper in to this concept lets first understand what is hashing and how it is used. 
+    Before dive deeper in to this concept lets first understand what is hashing and how it is used. 
 
 
    **Hashing**
