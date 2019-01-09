@@ -46,6 +46,18 @@ Time to do little bit of Math ...
   can directly ask data per sec  instead of month but its easier to calculate with data of a month...
 
 `considering the average time span of a URL (1-2 weeks, let's take the average ~ 10 days). Then assumed 1 click per day, keeping in mind that the top 20% got much more traffic than the rest 80%. This makes 100 mln * 10 days * 1 click per day = 1 bln.`
+
+**So Looking at data we can say that 90% traffic would come from redirection & 10 % traffic from Shortening**
+
+So Lets calculate how much traffic would be there per second
+
+We have  request rate = 1 BN/month  = 1,000,000,000/30*24*3600 ~ 400 Requests/ Second
+
+Now According to our previous calculation  == Roughly 40 Requests/Second  for Shortening (10 % of 400)
+ and 360 Requests/Second for Redirection (90% of 400)
+
+
+
   
 
 
