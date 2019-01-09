@@ -42,7 +42,7 @@
 
     While the migration of data is in effect , neither the new nor the old hash function is fully valid. So in effect, a large number of the requests cannot be serviced and you'll incur a downtime till the migration completes.
 
-    This problem is easily solved by Consistent hashing.
+    This problem is easily solved by [ConsistentHashing](https://github.com/gopalkrushnapattanaik/Interview/wiki/Consistent-Hashing).
 
      **Directory based sharding** : 
 
