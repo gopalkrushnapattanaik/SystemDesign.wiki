@@ -60,6 +60,8 @@ Here is the Hash Ring representation of the table above.
   
 Now Lets say we are trying to remove the index 4 , the new HashRing will be looking like this
 
+![](https://github.com/gopalkrushnapattanaik/Interview/blob/master/hashRing4.png)
+
 
 
 
