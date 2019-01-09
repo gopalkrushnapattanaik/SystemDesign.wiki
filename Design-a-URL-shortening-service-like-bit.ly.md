@@ -14,4 +14,5 @@ The design problem is more abstract , now lets understand what features or Use c
   5. **Automatic expiration** : should the service support any kind of expiring the urls after certain time or based on some other logic.
   6. **Manual link Removal** : should the system support to allow removing the any url manually
   7. **UI vs API** : should the system will have any UI or it can just expose services to consume.
+  8. **High Availability** of the system.
 
