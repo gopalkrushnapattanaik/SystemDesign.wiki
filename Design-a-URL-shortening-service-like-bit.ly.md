@@ -1,0 +1,17 @@
+# Design a URL shortening service like bit.ly
+
+The design problem is more abstract , now lets understand what features or Use cases this service will have from interviewer 
+
+ **Use Cases** :-
+
+  1. **Shortening** : means take a long url => return a shorter url
+  2. **Redirection** : means take a short url and redirect it to corresponding long url
+
+ Few more Use cases we can ask which interviewer might expect
+  
+  3. **Custom Url** : Will the service support a custom url for each client
+  4. **Analytics** : On how much usage of a url and something like that
+  5. **Automatic expiration** : should the service support any kind of expiring the urls after certain time or based on some other logic.
+  6. **Manual link Removal** : should the system support to allow removing the any url manually
+  7. **UI vs API** : should the system will have any UI or it can just expose services to consume.
+
