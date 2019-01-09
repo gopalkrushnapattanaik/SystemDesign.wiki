@@ -60,6 +60,12 @@ Here are give below few pointes, Which will help in designing the system ..
 
 ![](https://cdn-images-1.medium.com/max/1600/1*WPnv_6sG9k4oG3S1A09MDA.jpeg)
 
+
+* **ACID vs BASE**
+
+
+* **
+
         
 
 
