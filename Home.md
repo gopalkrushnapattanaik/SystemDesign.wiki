@@ -42,7 +42,7 @@ Here are give below few pointes, Which will help in designing the system ..
 
 * > 
 
-   [**Optimistic vs Pessimistic Locking**]
+   [**Optimistic vs Pessimistic Locking**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Optimistic-Locking-vs-Pessimistic-Locking)
    
 
 * > 
