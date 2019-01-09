@@ -2,7 +2,7 @@
 
 The design problem is more abstract , now lets understand what features or Use cases this service will have from interviewer 
 
- **Use Cases** :-
+ > **Use Cases** :-
 
   1. **Shortening** : means take a long url => return a shorter url
   2. **Redirection** : means take a short url and redirect it to corresponding long url
@@ -28,7 +28,7 @@ Lets say the interviewer tells to skip point 4,5,6,7.... so we have frozen scope
 
 Now as we have the scope finalised lets now come to Constraints part of the problem.
 
- **Constraints**
+>  **Constraints**
  
  Any System will have bare minimum two types of constraints related to 
  
@@ -73,7 +73,11 @@ Lets Assume
 
   
 
+> **Abstract Design**
 
+> **Understanding Bottlenecks**
+
+> **Scaling the abstract design**
 
   
 
