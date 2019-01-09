@@ -96,13 +96,13 @@ Here are give below few pointes, Which will help in designing the system ..
 
 * > 
 
-[**MicroServices**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Microservices)
+   [**MicroServices**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Microservices)
 
 * > **Oauth & jwt**
 
 * > 
 
-[**CRUD vs CQRS**](https://github.com/gopalkrushnapattanaik/Interview/wiki/CRUD-vs-CQRS)
+   [**CRUD vs CQRS**](https://github.com/gopalkrushnapattanaik/Interview/wiki/CRUD-vs-CQRS)
 
 
 ### Few More Topics 
