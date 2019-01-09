@@ -67,4 +67,6 @@ Lets say we are adding one index instead of removing then the new Ring will be l
 
 ![](https://github.com/gopalkrushnapattanaik/Interview/blob/master/HashRing-5Index.jpg)
 
+By looking at the ConsistentHashRings we can say that now whenever we add or remove new indexes we are not making changes to all the indexes , when we removed the index 4, all the hash keys now falls in to index-0 all other indexes remain un-touched, similarly when we added index 5,  
+
   
