@@ -35,9 +35,9 @@ Here are give below few pointes, Which will help in designing the system ..
      
      [**CAP-Theorem**](https://github.com/gopalkrushnapattanaik/Interview/wiki/CAP-Theorem)
 
-* > **ACID vs BASE**
+* > 
 
-    https://github.com/gopalkrushnapattanaik/Interview/wiki/ACID-vs-BASE
+   [**ACID vs BASE**](https://github.com/gopalkrushnapattanaik/Interview/wiki/ACID-vs-BASE)
 
 * > **Partitioning & Sharding Data**
    
