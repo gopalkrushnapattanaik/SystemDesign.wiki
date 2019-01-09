@@ -16,3 +16,11 @@ The design problem is more abstract , now lets understand what features or Use c
   7. **UI vs API** : should the system will have any UI or it can just expose services to consume.
   8. **High Availability** of the system.
 
+
+Lets say the interviewer tells to skip point 4,5,6,7.... so we have frozen scope of system
+
+
+ 1. Shortening
+ 2. Redirection
+ 3. CustomUrl
+ 4. High Availability 
