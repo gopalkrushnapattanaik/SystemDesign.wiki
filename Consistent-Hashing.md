@@ -46,7 +46,7 @@
 
 for e.g.
    
-![](https://github.com/gopalkrushnapattanaik/Interview/blob/master/Screen%20Shot%202019-01-09%20at%205.45.41%20PM.png)
+![](https://github.com/gopalkrushnapattanaik/Interview/blob/master/Screen%20Shot%202019-01-09%20at%206.13.51%20PM.png)
  
 
 By looking at the table above we can easily find out that how the hash ranges repeats to the tables indexes , this 
