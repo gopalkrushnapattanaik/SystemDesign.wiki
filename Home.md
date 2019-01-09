@@ -137,9 +137,27 @@ BASE properties are much looser than ACID guarantees, but there isn’t a direct
    2. If your Site/system experiences additional growth then it may be necessary to further shard a feature specific database across multiple servers.
 
      **Key or hash based sharding** : 
+     
+     In this case, an entity has a value ( Eg. IP address of a client application) which can be used as an input to a hash function and a resultant hash value generated. This hash value determines which database server(shard) to use.
+
+    As a simple example, imagine you have 4 database servers and each request contained an application id which was incremented by 1 every time a new application is registered.
+
+    In this case, you can simply perform a modulo operation on the application id with the number 4 and take the remainder to determine which server the application data should be placed on.
+   
+    The main drawback of this method is that elastic load balancing ( dynamically adding/removing database servers) becomes very difficult and expensive. 
+
+    For example, if we wanted to add 6 more servers, majority of the keys would need to be remapped and migrated to new servers. Also, the hash function will need to be changed from modulo 4 to modulo 10.
+
+    While the migration of data is in effect , neither the new nor the old hash function is fully valid. So in effect, a large number of the requests cannot be serviced and you'll incur a downtime till the migration completes.
+
+    This problem is easily solved by Consistent hashing.
 
      **Directory based sharding** : 
- 
+
+     Directory based shard partitioning involves placing a lookup service in front of the sharded databases. The lookup service knows the current partitioning scheme and keeps a map of each entity and which database shard it is stored on. The lookup service is usually implemented as a webservice.
+
+     The client application first queries the lookup service to figure out the shard (database partition) on which the entity resides/should be placed. Then it queries / updates the shard returned by the lookup service.
+     
   For more details visit https://www.acodersjourney.com/database-sharding/
 
 
