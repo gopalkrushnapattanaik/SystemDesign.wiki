@@ -38,6 +38,17 @@
 
   So complete rehashing and re arranging table structure altogether need to happen and this is a very costly operation and time consuming and hence to deal with such scenarios we have a new concept called **Consistent Hashing** .
 
+
+
+  ***Consistent Hashing***
+
+  Now Lets Imagine instead of using the Modulo operator we consider the Table indexes to store values of those keys whose hash function value comes under a certain range.
+
+for e.g.
+   
+
+ 
+
   
 
 
