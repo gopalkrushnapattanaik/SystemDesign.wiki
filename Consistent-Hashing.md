@@ -63,6 +63,8 @@ Now Lets say we are trying to remove the index 4 , the new HashRing will be look
 ![](https://github.com/gopalkrushnapattanaik/Interview/blob/master/hashRing4.png)
 
 
+Lets say we are adding one index instead of removing then the new Ring will be like this
+
 
 
   
