@@ -24,3 +24,6 @@ Lets say the interviewer tells to skip point 4,5,6,7.... so we have frozen scope
  2. Redirection
  3. CustomUrl
  4. High Availability 
+
+
+Now as we have the scope finalised lets now come to Constraints part of the problem.
