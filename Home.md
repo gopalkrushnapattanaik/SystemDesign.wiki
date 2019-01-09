@@ -31,9 +31,9 @@ Here are give below few pointes, Which will help in designing the system ..
      
      for more visit https://www.esds.co.in/blog/vertical-scaling-horizontal-scaling/#sthash.kjOZcTXI.dpbs 
 
- * > **CAP Theorem**
+ * > 
      
-     https://github.com/gopalkrushnapattanaik/Interview/wiki/CAP-Theorem
+     [**CAP-Theorem**](https://github.com/gopalkrushnapattanaik/Interview/wiki/CAP-Theorem)
 
 * > **ACID vs BASE**
 
