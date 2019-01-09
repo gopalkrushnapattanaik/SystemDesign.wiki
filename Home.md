@@ -114,4 +114,6 @@ Here are give below few pointes, Which will help in designing the system ..
 * > **Oauth & jwt**
 
 * > **CRUD vs CQRS**
+ 
+https://github.com/gopalkrushnapattanaik/Interview/wiki/CRUD-vs-CQRS
 
