@@ -60,3 +60,56 @@ Here are give below few pointes, Which will help in designing the system ..
     In the latter case you open the transaction with the TxID and then reconnect using that ID. The DBMS maintains the locks and allows you to pick the session back up through the TxID. This is how distributed transactions using two-phase commit protocols (such as XA or COM+ Transactions) work.
 
    *Microsoft SQL server defaults to page locking - basically the row you're reading and a few either side. Row locking is more accurate but much slower. It's often worth setting your transactions to read-committed or no-lock to avoid deadlocks while reading.*
+
+
+* > **Strong vs Eventual Consistency**
+
+
+* > **Relational vs Nosql**
+
+* > **Types Of No Sql**
+
+* > **Caching**
+
+* > **Data Center /Racks/Hosts **
+
+* > **CPU/Memory/hardware/Network bandwidth**
+
+* > **Random vs Sequential Read/write in to hard disk**
+
+* > **HTTP vs HTTP2 vs WebSocket**
+
+* > **TCP/IP Model**
+
+* > **IPV4 vs IPV6**
+
+* > **TCP Vs UDP**
+
+* > **DNS Lookup**
+
+* > **HTTPS & TLS**
+
+* > **Public Key Infrastructure and Certificate Authority**
+
+* > **Symmetric & Asymmetric Key**
+
+* > **Load Balancer L4 & L7**
+
+* > **CDN & Edge**
+
+* > **Bloom Filter & Count min sketch**
+
+* > **Design Patterns and Object Oriented Design**
+
+* > **Virtual Machines and Containers**
+
+* > **Publisher - Subscriber Over a Queue**
+
+* > **MapReduce**
+
+* > **MultiThreading, Concurrency, Locks, Synchronisation**
+
+* > **MicroServices**
+
+* > **Oauth & jwt**
+
