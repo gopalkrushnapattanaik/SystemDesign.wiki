@@ -51,7 +51,7 @@ Time to do little bit of Math ...
 
 So Lets calculate how much traffic would be there per second
 
-We have  request rate = 1 BN/month  = 1,000,000,000/30*24*3600 ~ 400 Requests/ Second
+We have  request rate = 1 BN/month  = 1,000,000,000/(30 * 24 * 3600) ~ 400 Requests/ Second
 
  According to our previous calculation  == Roughly 40 Requests/Second  for Shortening (10 % of 400)
  and 360 Requests/Second for Redirection (90% of 400)
@@ -59,17 +59,17 @@ We have  request rate = 1 BN/month  = 1,000,000,000/30*24*3600 ~ 400 Requests/ S
 
 Now that we know how much traffic or requests we are going to serve per second lets now come to data part and calculate the amount of data we are going to deal with...
 
-Now We know that we are creating 40 new URLs / second , so lets say we have to maintain 5 years of data so by doing a rough calculation we can come to 40*3600*24*30*12*5 ==> 6 BN urls.....
+Now We know that we are creating 40 new URLs / second , so lets say we have to maintain 5 years of data so by doing a rough calculation we can come to 40 * 3600 * 24 * 30 * 12 * 5 ==> 6 BN urls.....
  
 Lets Assume
 
 
   * On an average the long URLs will be having 500 character long i.e. 500 bytes...
   * Lets say we are going to use Base 62 model (a-z,A-Z,0-9) to hash the urls to create short urls, then it is sufficient that we can have 6 bytes hashes for each url which can generate 62^6=56 billion hashes , so our data systems can last roughly 9-10 years which is a good amount of time
-  * Now as we will be storing data for both url and short urls together , so lets do a calculation on how much data we are going to store over a period of 5 years ... ==> 5*12*30*24*3600*40*500 ~ 3TB of data for Urls , 5*12*30*24*3600*40*6= 36 GB of Hashes....
+  * Now as we will be storing data for both url and short urls together , so lets do a calculation on how much data we are going to store over a period of 5 years ... ==> 5 * 12 * 30 * 24 * 3600 * 40 * 500 ~ 3TB of data for Urls , 5 * 12 *30 * 24 * 3600 * 40 * 6= 36 GB of Hashes....
 
-  * lets calculate how much data we are going to write/ second  ==> 40*(500+6) =>20K bytes
-  * Calcualte how much data we are going to read/Second => 360*(500+6) =>180K
+  * lets calculate how much data we are going to write/ second  ==> 40 * (500+6) =>20K bytes
+  * Calcualte how much data we are going to read/Second => 360 * (500+6) =>180K
 
   
 
