@@ -52,11 +52,13 @@ for e.g.
 By looking at the table above we can easily find out that how the hash ranges repeats to the tables indexes , this 
 can be represented easily by a Circle or Ring, called **Hash Ring** , the main advantage of this type of hashing is its elasticity nature and it successfully avoids the need of rehashing the entire table in case of a table index added or removed.
 
+Here is the Hash Ring representation of the table above.
 
+![](https://github.com/gopalkrushnapattanaik/Interview/blob/master/HashRing.png)
 
 
   
-
+Now Lets say we are trying to remove the index 4 , the new HashRing will be looking like this
 
 
 
