@@ -119,3 +119,21 @@ Here are give below few pointes, Which will help in designing the system ..
  
     https://github.com/gopalkrushnapattanaik/Interview/wiki/CRUD-vs-CQRS
 
+
+### Few More Topics 
+
+* Cassandra
+* Couchbase/Mongodb
+* MySql
+* Memcached
+* Redis
+* Zookeeper
+* Kafka
+* NGINX
+* HAProxy
+* Solar/Elastic Search
+* Any BLOB store lie Amazon S3
+* Docker 
+* Kubernetes/Mesos
+* Hadoop/Spark
+* HDFS
