@@ -32,11 +32,11 @@
     
    But there are cases when for different keys can have same Table Index , in that case the value will be overridden and hence will result wrong value for a given key, to tackle with this problem of **Hash Collision** ,we have to store the values along with its keys as a linked list in the same table index, so that we can check the equals on Key whenever a hash collision occurs while getting value. 
 
-   In case of collision the worst case we can get the value for a key in O(n) time complexity , if we use more robust data structure line BST instead of linked list then the retrieval can still be faster with time complexity of O(logN) .
+   In case of collision the worst case we can get the value for a key in O(n) time complexity , if we use more robust data structure like BST instead of linked list then the retrieval can still be faster with time complexity of O(logN) .
 
-   Still now its clear but lets say we are adding more table locations or removing some table location to increase the efficiency if this structure , for example lets say we have large number of collisions and hence the over all performance is degrading so we will be increasing the table size from the initial size, in this case what would happen is we will end up with re hashing all the existing available keys as well according to new formula as  module operator has been now changed because of a change in table size.
+   Till now its clear but lets say we are adding more table locations or removing some table location to increase the efficiency if this structure , for example lets say we have large number of collisions and hence the over all performance is degrading so we will be increasing the table size from the initial size, in this case what would happen is we will end up with re-hashing all the existing available keys as well according to new formula as  module operator has been now changed because of a change in table size.
 
-  So complete rehashing and re arranging table structure altogether is a very costly operation and time consuming and hence to deal with such scenarios we have a new concept called **Consistent Hashing** .
+  So complete rehashing and re arranging table structure altogether need to happen and this is a very costly operation and time consuming and hence to deal with such scenarios we have a new concept called **Consistent Hashing** .
 
   
 
