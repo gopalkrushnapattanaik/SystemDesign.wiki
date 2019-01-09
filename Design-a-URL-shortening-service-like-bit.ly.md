@@ -27,3 +27,24 @@ Lets say the interviewer tells to skip point 4,5,6,7.... so we have frozen scope
 
 
 Now as we have the scope finalised lets now come to Constraints part of the problem.
+
+ **Constraints**
+ 
+ Any System will have bare minimum two types of constraints related to 
+ 
+ 1. **Traffic** - The amount of traffic system can under go.
+ 2. **Data** - Amount of Data we will be dealing with
+
+Time to do little bit of Math ...
+
+   Lets ask interviewer now , like 
+
+   how much requests the system will handle in a month ??
+
+   how many new urls has to be created in a month??
+
+  can directly ask data per sec  instead of month but its easier to calculate with data of a month...
+
+  
+
+
