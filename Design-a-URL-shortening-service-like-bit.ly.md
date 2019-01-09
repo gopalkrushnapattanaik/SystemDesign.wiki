@@ -39,12 +39,13 @@ Time to do little bit of Math ...
 
    Lets ask interviewer now , like 
 
-   how much requests the system will handle in a month ??
+   how much requests the system will handle in a month ??   **1 BN**
 
-   how many new urls has to be created in a month??
+   how many new urls has to be created in a month?? **100 MLN**
 
   can directly ask data per sec  instead of month but its easier to calculate with data of a month...
 
+`considering the average time span of a URL (1-2 weeks, let's take the average ~ 10 days). Then assumed 1 click per day, keeping in mind that the top 20% got much more traffic than the rest 80%. This makes 100 mln * 10 days * 1 click per day = 1 bln.`
   
 
 
