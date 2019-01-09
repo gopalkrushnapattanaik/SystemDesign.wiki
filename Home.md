@@ -39,13 +39,13 @@ Here are give below few pointes, Which will help in designing the system ..
 
    [**ACID vs BASE**](https://github.com/gopalkrushnapattanaik/Interview/wiki/ACID-vs-BASE)
 
-* > **Partitioning & Sharding Data**
+* > 
+
+   [**Partitioning & Sharding Data**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Partitioning-&-Sharding)
    
-    https://github.com/gopalkrushnapattanaik/Interview/wiki/Partitioning-&-Sharding
+* > 
 
-* > **Consistent Hashing**
-
-    https://github.com/gopalkrushnapattanaik/Interview/wiki/Consistent-Hashing
+   [**Consistent Hashing**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Consistent-Hashing) 
 
 * > **Optimistic vs Pessimistic Locking**
 
@@ -62,9 +62,9 @@ Here are give below few pointes, Which will help in designing the system ..
    *Microsoft SQL server defaults to page locking - basically the row you're reading and a few either side. Row locking is more accurate but much slower. It's often worth setting your transactions to read-committed or no-lock to avoid deadlocks while reading.*
 
 
-* > **Strong vs Eventual Consistency**
+* > 
 
-    https://github.com/gopalkrushnapattanaik/Interview/wiki/Eventually-Consistent
+[**Strong vs Eventual Consistency**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Eventually-Consistent)
 
 * > **Relational vs Nosql**
 
@@ -110,15 +110,15 @@ Here are give below few pointes, Which will help in designing the system ..
 
 * > **MultiThreading, Concurrency, Locks, Synchronisation**
 
-* > **MicroServices**
-    
-    https://github.com/gopalkrushnapattanaik/Interview/wiki/Microservices
+* > 
+
+[**MicroServices**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Microservices)
 
 * > **Oauth & jwt**
 
-* > **CRUD vs CQRS**
- 
-    https://github.com/gopalkrushnapattanaik/Interview/wiki/CRUD-vs-CQRS
+* > 
+
+[**CRUD vs CQRS**](https://github.com/gopalkrushnapattanaik/Interview/wiki/CRUD-vs-CQRS)
 
 
 ### Few More Topics 
