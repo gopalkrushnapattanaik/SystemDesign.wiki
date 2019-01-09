@@ -44,3 +44,5 @@ Here are give below few pointes, Which will help in designing the system ..
     https://github.com/gopalkrushnapattanaik/Interview/wiki/Partitioning-&-Sharding
 
 * > **Consistent Hashing**
+
+    https://github.com/gopalkrushnapattanaik/Interview/wiki/Consistent-Hashing
