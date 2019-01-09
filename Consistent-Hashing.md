@@ -69,4 +69,12 @@ Lets say we are adding one index instead of removing then the new Ring will be l
 
 **By looking at the ConsistentHashRings we can say that now whenever we add or remove new indexes we are not making changes to all the indexes , when we removed the index-4, all the hash keys now falls in to index-0 all other indexes remain un-touched, similarly when we added index-5,  only index-0 went changes where the keys under the range of 5000-5999 migrated to the new index.**
 
+
+**Applications of Consistent Hashing**
+
+* Elastically scaling in or scaling out using Load balancers. where we can effortlessly add new servers to service or remove existing servers .
+
+* Caching of Data in key value pairs like memcached.
+
+* Database Sharding using consistent hashing to add or remove shards to existing partitions. (Amazon Dynamo / Cassandra...)
   
