@@ -69,11 +69,22 @@ Lets Assume
   * Now as we will be storing data for both url and short urls together , so lets do a calculation on how much data we are going to store over a period of 5 years ... ==> 5 * 12 * 30 * 24 * 3600 * 40 * 500 ~ 3TB of data for Urls , 5 * 12 *30 * 24 * 3600 * 40 * 6= 36 GB of Hashes....
 
   * lets calculate how much data we are going to write/ second  ==> 40 * (500+6) =>20K bytes
-  * Calcualte how much data we are going to read/Second => 360 * (500+6) =>180K
+  * Calcualate how much data we are going to read/Second => 360 * (500+6) =>180K
 
   
 
 > **Abstract Design**
+   
+   Now coming to a basic design , it can have one application layer and one data layer.
+
+   1. *Application Service Layer* that serves the requests
+             1. ShorteningService
+             2. RedirectionService
+   2. *Data Storage layer* that keeps the mapping of Hash=>url mapping
+   
+
+
+
 
 > **Understanding Bottlenecks**
 
