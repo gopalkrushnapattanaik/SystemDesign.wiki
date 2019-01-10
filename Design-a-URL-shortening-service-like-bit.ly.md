@@ -78,11 +78,22 @@ Lets Assume
    Now coming to a basic design , it can have one application layer and one data layer.
 
    1. *Application Service Layer* that serves the requests
-             1. ShorteningService
-             2. RedirectionService
+
+         1. ShorteningService
+
+         2. RedirectionService
+
    2. *Data Storage layer* that keeps the mapping of Hash=>url mapping
    
+  We can use the Base 62 Encoding and a 6 byte representation of the long url for shortening
 
+  ```ShortUrl= Base62_Converter(longUrl)(take first 6 bytes of result to form Url)```
+
+For security purpose we can also use some kind of hashing algorithm like md5 along with some salt
+
+  ```ShortUrl= Base62_Converter(md5(longUrl+random_salt))(take first 6 bytes of result to form Url)```
+
+  
 
 
 
