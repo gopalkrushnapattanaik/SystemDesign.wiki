@@ -99,6 +99,12 @@ For security purpose we can also use some kind of hashing algorithm like md5 alo
 
 > **Understanding Bottlenecks**
 
+
+  Now that you have your high-level design, start thinking about what bottlenecks it has. Perhaps your system needs a load balancer and many machines behind it to handle the user requests. Or maybe the data is so huge that you need to distribute your database on multiple machines. What are some of the downsides that occur from doing that? Is the database too slow and does it need some in-memory caching?
+
+* In our case even if 400 requests/seconds looks not that much load but the amount data we will be dealing would be 200k bytes /seconds so we need to think of how can we use any caching or sharding of DB to make it faster and should not be a bottle neck. like as 80% requests would be for reading DB so we can think of a caching layer on top of DB which will serve the Redirection service and in this way we will reduce the load on DB .
+
+
 > **Scaling the abstract design**
 
   
