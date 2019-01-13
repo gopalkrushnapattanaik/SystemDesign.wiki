@@ -50,6 +50,11 @@ Here are give below few pointes, Which will help in designing the system ..
 
    [**Strong vs Eventual Consistency**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Eventually-Consistent)
 
+* > 
+
+
+   [**couchbase architecture**](https://dzone.com/articles/couchbase-architecture-deep)
+
 * > **Relational vs Nosql**
 
 * > **Types Of No Sql**
