@@ -63,6 +63,14 @@ Here are give below few pointes, Which will help in designing the system ..
 
    [**BLOOM Filter**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Bloom-Filter)
 
+* > 
+
+   [**MicroServices**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Microservices)
+
+* > 
+
+   [**CRUD vs CQRS**](https://github.com/gopalkrushnapattanaik/Interview/wiki/CRUD-vs-CQRS)
+
 * > **Relational vs Nosql**
 
 * > **Types Of No Sql**
@@ -105,15 +113,8 @@ Here are give below few pointes, Which will help in designing the system ..
 
 * > **MultiThreading, Concurrency, Locks, Synchronisation**
 
-* > 
-
-   [**MicroServices**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Microservices)
-
 * > **Oauth & jwt**
 
-* > 
-
-   [**CRUD vs CQRS**](https://github.com/gopalkrushnapattanaik/Interview/wiki/CRUD-vs-CQRS)
 
 
 ### Few More Topics 
