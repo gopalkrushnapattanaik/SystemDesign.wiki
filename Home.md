@@ -55,7 +55,7 @@ Here are give below few pointes, Which will help in designing the system ..
 
    [**couchbase architecture**](https://dzone.com/articles/couchbase-architecture-deep)
 
-* >[**Count min sketch**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Count-Min-Sketch)
+* > [**Count min sketch**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Count-Min-Sketch)
 
 * > **Relational vs Nosql**
 
