@@ -81,9 +81,18 @@ So the frequency = min { 2,2,2,2} = 2
 
 In some cases due to hash collision we might get the frequency little more than what is expected to come, hence it guarantees to give the exact frequency or more. The accuracy will depend upon how unique the hash functions return the values… and also the more the hash function the more accurate will be the frequency.
 
+In this way Count min sketch allows to calculate frequency of large data streams in sub linear space using same O(1) constant time complexity.
 
 
+_**Count-Min Sketches are incredibly efficient. A 1000x8 Count-Min Sketch (that is, 8 hash functions that each map to a 1000-length array), would need to store eight-thousand 32-bit integers. That’s a total of 32 KB — literally orders of magnitudes smaller than the massive 32 GB Hash Table we were contemplating earlier!**_
 
+
+**Applications**
+
+* Compressed Sensing
+* Networking
+* Databases
+* NLP, Security, Machine Learning..
 
 
 
