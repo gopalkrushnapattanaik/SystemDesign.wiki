@@ -26,7 +26,7 @@ _For example, checking availability of username is set membership problem, where
 
 * To decide whether a input is present or nit , again all hash functions calculate the out put and check in the bit array if all positions are having 1 , then that item present /might  present in set, if any one of the position have 0 entry then the item definitely not present in set. 
 
-**According to Theory if one uses 23 Hash Functions to calculate the bits , then the probability of mistake is 1 in 10 million entries**
+**According to Theory if one uses 23 Hash Functions to calculate the bits , then the probability of mistake is 1 in 10 million entries** 
 
 
 ## Applications of Bloom filters
