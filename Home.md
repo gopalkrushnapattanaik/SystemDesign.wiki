@@ -73,7 +73,9 @@ Here are give below few pointes, Which will help in designing the system ..
 
 * > **Relational vs Nosql**
 
-* > **Types Of No Sql**
+* >
+
+   [**Types Of No Sql**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Diffrenet-Types-Of-NoSqls)
 
 * > **Caching**
 
