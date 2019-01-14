@@ -17,6 +17,111 @@ To tackle this memory in efficiency model , we can use count min sketch to calcu
 Lets understand the count min sketch algorithm with an example
 
 
+Lets say we have a stream of data  
+
+Stream = {A,A,B,A,B,D,A……..}
+
+Lets define 4 hash functions H1,H2,H3,H4 and lets assume the below table for their out puts
+
+ 	A	B	C	D	T
+H1	1	3	6	2	5
+H2	3	5	2	1	4
+H3	1	3	5	4	2
+H4	2	1	3	4	5
+
+
+Now Lets Create a 2 X 2 Matrix to keep a track of count of input streams
+
+Here is the matrix of Hash function  X  possible Outputs
+
+Matrix 	1	2	3	4	5	6
+H1	0	0	0	0	0	0
+H2	0	0	0	0	0	0
+H3	0	0	0	0	0	0
+H4	0	0	0	0	0	0
+
+
+Now for each data from stream now lets calculate the Hash outputs and increment the corresponding counter in the table….
+
+H1(A) = 1, H2(A) = 3, H3(A) = 1, H4(A)=2
+
+So by increasing the corresponding counts in the matrix we will have ..
+
+Matrix 	1	2	3	4	5	6
+H1	1	0	0	0	0	0
+H2	0	0	1	0	0	0
+H3	1	0	0	0	0	0
+H4	0	1	0	0	0	0
+
+Similarly next in stream we again get A so lets update the table .. so now the table will be
+
+Matrix 	1	2	3	4	5	6
+H1	2	0	0	0	0	0
+H2	0	0	2	0	0	0
+H3	2	0	0	0	0	0
+H4	0	2	0	0	0	0
+
+ Next in the stream we have B .. So the Hash output of B is
+H1(B)= 3 ,H2(B)= 5 , H3(B) = 3 , H4(B) =1 …  so lets update matrix accordingly
+
+Matrix 	1	2	3	4	5	6
+H1	2	0	1	0	0	0
+H2	0	0	2	0	1	0
+H3	2	0	1	0	0	0
+H4	1	2	0	0	0	0
+
+Next  again A so updated matrix is 
+
+Matrix 	1	2	3	4	5	6
+H1	3	0	1	0	0	0
+H2	0	0	3	0	1	0
+H3	3	0	1	0	0	0
+H4	1	3	0	0	0	0
+
+
+Next in Stream is  B
+
+Matrix 	1	2	3	4	5	6
+H1	3	0	2	0	0	0
+H2	0	0	3	0	2	0
+H3	3	0	2	0	0	0
+H4	2	3	0	0	0	0
+
+
+Now Next in Stream is D
+
+H1(D)= 2 ,H2(D)= 1 , H3(D) = 4 , H4(D) =4
+
+So updated matrix will be….
+
+Matrix 	1	2	3	4	5	6
+H1	3	1	2	0	0	0
+H2	1	0	3	0	2	0
+H3	3	0	2	1	0	0
+H4	2	3	0	1	0	0
+
+
+Now again A…. so updated matrix is
+
+Matrix 	1	2	3	4	5	6
+H1	4	1	2	0	0	0
+H2	1	0	4	0	2	0
+H3	4	0	2	1	0	0
+H4	2	4	0	1	0	0
+Now lets calculate the frequency of  A…
+
+Again pass A to all hash functions and result is  H1(A) = 1, H2(A) = 3, H3(A) = 1, H4(A)=2
+
+Now take the array of these positions in matrix which comes to {4,4,4,4} .. so minimum of this comes to 4 so The frequency of A= 4.
+
+Similarly Lets calculate frequency of B  H1(B)= 3 ,H2(B)= 5 , H3(B) = 3 , H4(B) =1,
+So the frequency = min { 2,2,2,2} = 2
+
+
+In some cases due to hash collision we might get the frequency little more than what is expected to come, hence it guarantees to give the exact frequency or more. The accuracy will depend upon how unique the hash functions return the values… and also the more the hash function the more accurate will be the frequency.
+
+
+
 
 
 
