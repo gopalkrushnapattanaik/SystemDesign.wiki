@@ -133,3 +133,18 @@ Here are give below few pointes, Which will help in designing the system ..
 * Kubernetes/Mesos
 * Hadoop/Spark
 * HDFS
+
+
+## Design Architecture Problems
+
+* Design a URL shortener
+* Design a Google search Auto Type
+* Design Twitter
+* Design Instagram
+* Design Facebook
+* Design Linkedin
+* Design Messaging/chat Service like WhatsApp
+* Design Cricinfo
+* Design Netflix
+* Design Uber
+
