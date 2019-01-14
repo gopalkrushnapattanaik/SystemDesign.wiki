@@ -87,7 +87,9 @@ Here are give below few pointes, Which will help in designing the system ..
 
 * > **CDN & Edge**
 
-* > **Bloom Filter & Count min sketch**
+* > [Count min sketch**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Count-Min-Sketch)
+
+* > **BLOOM Filter**
 
 * > **Design Patterns and Object Oriented Design**
 
