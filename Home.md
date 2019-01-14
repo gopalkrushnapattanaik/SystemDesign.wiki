@@ -55,7 +55,13 @@ Here are give below few pointes, Which will help in designing the system ..
 
    [**couchbase architecture**](https://dzone.com/articles/couchbase-architecture-deep)
 
-* > [**Count min sketch**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Count-Min-Sketch)
+* > 
+
+   [**Count min sketch**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Count-Min-Sketch)
+
+* > 
+
+   [**BLOOM Filter**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Bloom-Filter)
 
 * > **Relational vs Nosql**
 
@@ -88,8 +94,6 @@ Here are give below few pointes, Which will help in designing the system ..
 * > **Load Balancer L4 & L7**
 
 * > **CDN & Edge**
-
-* > **BLOOM Filter**
 
 * > **Design Patterns and Object Oriented Design**
 
