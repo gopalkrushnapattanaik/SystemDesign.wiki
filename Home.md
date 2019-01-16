@@ -87,13 +87,21 @@ Here are give below few pointes, Which will help in designing the system ..
 
 * > **HTTP vs HTTP2 vs WebSocket**
 
-* > **TCP/IP Model**
+* > 
 
-* > **IPV4 vs IPV6**
+   [**TCP/IP Model**](https://www.geeksforgeeks.org/computer-network-tcpip-model/)
 
-* > **TCP Vs UDP**
+* >
 
-* > **DNS Lookup**
+   [**IPV4 vs IPV6**](https://www.geeksforgeeks.org/differences-between-ipv4-and-ipv6/)
+
+* > 
+
+   [**TCP Vs UDP**](https://www.geeksforgeeks.org/differences-between-tcp-and-udp/)
+
+* > 
+
+   [**DNS Lookup**](http://www.steves-internet-guide.com/dns-lookups/)
  
 * > 
 
