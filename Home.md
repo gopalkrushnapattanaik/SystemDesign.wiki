@@ -20,6 +20,10 @@ Here are give below few pointes, Which will help in designing the system ..
 
 ## The Must Read Concepts 
 
+ * > 
+
+    [**Scalable System Design Patterns**](http://horicky.blogspot.com/2010/10/scalable-system-design-patterns.html)
+
  * >
 
     [**Vertical vs Horizontal scaling**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Vertical-Scaling-vs-Horizontal-Scaling)
