@@ -121,7 +121,9 @@ Here are give below few pointes, Which will help in designing the system ..
 
     [**Symmetric & Asymmetric Key**](https://www.ssl2buy.com/wiki/symmetric-vs-asymmetric-encryption-what-are-differences)
 
-* > **Load Balancer L4 & L7**
+* > 
+
+   [**Load Balancer L4 & L7**](https://freeloadbalancer.com/load-balancing-layer-4-and-layer-7/)
 
 * > 
 
