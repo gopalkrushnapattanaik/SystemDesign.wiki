@@ -103,7 +103,9 @@ Here are give below few pointes, Which will help in designing the system ..
 
     [**Public Key Infrastructure and Certificate Authority**](https://docs.microsoft.com/en-us/windows/desktop/seccertenroll/public-key-infrastructure)
 
-* > **Symmetric & Asymmetric Key**
+* > 
+
+    [**Symmetric & Asymmetric Key**](https://www.ssl2buy.com/wiki/symmetric-vs-asymmetric-encryption-what-are-differences)
 
 * > **Load Balancer L4 & L7**
 
