@@ -94,10 +94,14 @@ Here are give below few pointes, Which will help in designing the system ..
 * > **TCP Vs UDP**
 
 * > **DNS Lookup**
-
+ 
 * > 
 
     [**HTTPS & TLS**](https://howhttps.works/https-ssl-tls-differences/)
+
+* > 
+
+    [**SSL Handshake**](https://howhttps.works/the-handshake/)
 
 * > 
 
