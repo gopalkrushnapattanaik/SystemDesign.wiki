@@ -99,7 +99,9 @@ Here are give below few pointes, Which will help in designing the system ..
 
     [**HTTPS & TLS**](https://howhttps.works/https-ssl-tls-differences/)
 
-* > **Public Key Infrastructure and Certificate Authority**
+* > 
+
+    [**Public Key Infrastructure and Certificate Authority**](https://docs.microsoft.com/en-us/windows/desktop/seccertenroll/public-key-infrastructure)
 
 * > **Symmetric & Asymmetric Key**
 
