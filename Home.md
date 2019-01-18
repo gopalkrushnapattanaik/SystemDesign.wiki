@@ -178,10 +178,15 @@ Here are give below few pointes, Which will help in designing the system ..
 * HDFS
 
 
+### Object Oriented Design Problems
+
+* Design a Parking lot
+* Design a Elevator
+* Design a jukebox
+
 ## Design Architecture Problems
 
 * Design a URL shortener
-* Design a Parking lot
 * Design a Google search Auto Type
 * Design Twitter
 * Design Instagram
