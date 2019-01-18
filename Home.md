@@ -181,6 +181,7 @@ Here are give below few pointes, Which will help in designing the system ..
 ## Design Architecture Problems
 
 * Design a URL shortener
+* Design a Parking lot
 * Design a Google search Auto Type
 * Design Twitter
 * Design Instagram
