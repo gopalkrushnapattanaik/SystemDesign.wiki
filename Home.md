@@ -180,7 +180,7 @@ Here are give below few pointes, Which will help in designing the system ..
 
 ### Object Oriented Design Problems
 
-* Design a Parking lot
+* [Design a Parking lot](https://www.geeksforgeeks.org/design-parking-lot-using-object-oriented-principles/)
 * Design a Elevator
 * Design a jukebox
 
