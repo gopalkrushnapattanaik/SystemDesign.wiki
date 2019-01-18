@@ -165,6 +165,7 @@ Here are give below few pointes, Which will help in designing the system ..
 * MySql
 * Memcached
 * Redis
+* Apache Ignite
 * Zookeeper
 * Kafka
 * NGINX
