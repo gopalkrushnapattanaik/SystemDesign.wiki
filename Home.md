@@ -88,8 +88,10 @@ Here are give below few pointes, Which will help in designing the system ..
    [**Caching**](https://aws.amazon.com/caching/)
 
 * > 
+    
+  [**Design LRU Cache**](https://github.com/gopalkrushnapattanaik/SystemDesign/wiki/LRU-Cache)
 
-   [**Design LRU Cache**] (https://github.com/gopalkrushnapattanaik/SystemDesign/wiki/LRU-Cache)
+
 * > **Data Center /Racks/Hosts**
 
 * > **CPU/Memory/hardware/Network bandwidth**
