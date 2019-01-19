@@ -15,6 +15,8 @@ This will be an efficient data structure as , removing and inserting nodes in a 
 ## Lets Design a LRU Cache of capacity 3 
 
 Added 3 key ,values to Cache...
+
+
 ![](https://github.com/gopalkrushnapattanaik/SystemDesign/blob/master/Screen%20Shot%202019-01-20%20at%2012.12.47%20AM.png)
 
 Added 4th Key Value 
