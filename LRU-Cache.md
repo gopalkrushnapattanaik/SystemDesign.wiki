@@ -10,4 +10,22 @@ LRU Cache can easily be implemented using a data structure that is combination o
 
 This will be an efficient data structure as , removing and inserting nodes in a doubly linked lined list takes constant time . So Over all we will have a Caching Mechanism that will operate in Constant time.
 
+### Example
+
+## Lets Design a LRU Cache of capacity 3 
+
+Added 3 key ,values to Cache...
+![](https://github.com/gopalkrushnapattanaik/SystemDesign/blob/master/Screen%20Shot%202019-01-20%20at%2012.12.47%20AM.png)
+
+Added 4th Key Value 
+
+![](https://github.com/gopalkrushnapattanaik/SystemDesign/blob/master/Screen%20Shot%202019-01-20%20at%2012.13.47%20AM.png)
+
+Here is how linked list is updated...
+
+![](https://github.com/gopalkrushnapattanaik/SystemDesign/blob/master/LRU.jpg)
+
+
+Here is the Coding implementation ... 
+https://github.com/gopalkrushnapattanaik/practice/tree/master/Algorithms/src/com/practice/algorithm/lrucache
 
