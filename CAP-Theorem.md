@@ -1,5 +1,7 @@
 *  > **CAP Theorem**
       
+    A quick read about CAP - http://ksat.me/a-plain-english-introduction-to-cap-theorem/
+
      CAP Theorem states that at given point of time one system can achieve either of two (from Consistency , Availability , Partition tolerance) .
 
      **Partition Tolerance**
