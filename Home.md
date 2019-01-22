@@ -81,7 +81,11 @@ Here are give below few pointes, Which will help in designing the system ..
 
 * >
 
-   [**Types Of No Sql**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Diffrenet-Types-Of-NoSqls)
+  [**Types Of No Sql**](https://github.com/gopalkrushnapattanaik/Interview/wiki/Diffrenet-Types-Of-NoSqls)
+
+* > 
+
+   [**What is Cache**](http://www.byte-notes.com/what-cache-memory)
 
 * > 
 
