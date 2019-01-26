@@ -197,7 +197,7 @@ Here are give below few pointes, Which will help in designing the system ..
 
 * Design a URL shortener
 * Design a Google search Auto Type
-* Design Twitter
+* [Design Twitter](https://github.com/donnemartin/system-design-primer/blob/master/solutions/system_design/twitter/README.md)
 * Design Instagram
 * Design Facebook
 * Design Linkedin
