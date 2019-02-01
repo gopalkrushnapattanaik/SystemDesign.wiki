@@ -202,8 +202,8 @@ Here are give below few pointes, Which will help in designing the system ..
 * Design Facebook
 * Design Linkedin
 * Design Messaging/chat Service like WhatsApp
-* Design Cricinfo
+* [Design Cricinfo](https://imgur.com/a/VbLE7vE)
 * Design Netflix
-* Design Uber
+* [Design Uber](https://imgur.com/a/c1Nkuvf)
 
 ## For More refer the link https://github.com/donnemartin/system-design-primer#index-of-system-design-topics
