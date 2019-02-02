@@ -189,9 +189,10 @@ Here are give below few pointes, Which will help in designing the system ..
 
 ### Object Oriented Design Problems
 
-* [Design a Parking lot](https://www.geeksforgeeks.org/design-parking-lot-using-object-oriented-principles/)
+* [Design a Parking lot](https://www.educative.io/collection/page/5668639101419520/5692201761767424/5770234338213888)
 * Design a Elevator
 * Design a jukebox
+* [Design a Library Management System](https://www.educative.io/collection/page/5668639101419520/5692201761767424/5636470266134528)
 
 ## Design Architecture Problems
 
