@@ -102,7 +102,8 @@ Here are give below few pointes, Which will help in designing the system ..
 
 * > **Random vs Sequential Read/write in to hard disk**
 
-* > **HTTP vs HTTP2 vs WebSocket**
+* > 
+  [**Long-Polling vs WebSockets vs Server-Sent Events**](https://www.educative.io/collection/page/5668639101419520/5649050225344512/5715426797420544)
 
 * > 
 
