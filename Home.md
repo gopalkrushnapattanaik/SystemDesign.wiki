@@ -197,7 +197,7 @@ Here are give below few pointes, Which will help in designing the system ..
 
 ## Design Architecture Problems
 
-* [Design a URL shortener](https://www.educative.io/collection/page/5668639101419520/5649050225344512/5668600916475904)
+* [Design a URL shortener](https://github.com/donnemartin/system-design-primer/blob/master/solutions/system_design/pastebin/README.md)
 * Design a Google search Auto Type
 * [Design Twitter](https://github.com/donnemartin/system-design-primer/blob/master/solutions/system_design/twitter/README.md)
 * [Design Instagram](https://www.educative.io/collection/page/5668639101419520/5649050225344512/5673385510043648)
