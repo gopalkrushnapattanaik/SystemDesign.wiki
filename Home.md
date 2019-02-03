@@ -190,6 +190,7 @@ Here are give below few pointes, Which will help in designing the system ..
 
 ### Object Oriented Design Problems
 
+* [OOAD /Class Diagram](https://www.educative.io/collection/page/5668639101419520/5692201761767424/6235413119238144)
 * [Design a Parking lot](https://www.educative.io/collection/page/5668639101419520/5692201761767424/5770234338213888)
 * Design a Elevator
 * Design a jukebox
