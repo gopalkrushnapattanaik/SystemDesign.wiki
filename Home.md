@@ -89,7 +89,7 @@ Here are give below few pointes, Which will help in designing the system ..
 
 * > 
 
-   [**Caching**](https://aws.amazon.com/caching/)
+   [**Caching**](https://github.com/donnemartin/system-design-primer#cache)
 
 * > 
     
