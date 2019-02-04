@@ -31,3 +31,7 @@ Here is how linked list is updated...
 Here is the Coding implementation ... 
 https://github.com/gopalkrushnapattanaik/practice/tree/master/Algorithms/src/com/practice/algorithm/lrucache
 
+
+Another simple implementation of LRUCache can be achieved effectively in java by using LinkedHashMap, which provides insertion order and can also maintain access order also we can override the remove eldest entry from the map conditionally by checking size.
+
+https://github.com/gopalkrushnapattanaik/practice/blob/master/Algorithms/src/com/practice/algorithm/lrucache/LRUCacheUsingLinkedHashMap.java 
