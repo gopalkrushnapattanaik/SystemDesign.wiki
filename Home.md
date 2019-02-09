@@ -173,8 +173,8 @@ Here are give below few pointes, Which will help in designing the system ..
 * Cassandra
 * Couchbase/Mongodb
 * MySql
-* Memcached
-* Redis
+* [Memcached](https://stackoverflow.com/questions/10558465/memcached-vs-redis)
+* [Redis](https://stackoverflow.com/questions/10558465/memcached-vs-redis)
 * Apache Ignite
 * Zookeeper
 * Kafka
