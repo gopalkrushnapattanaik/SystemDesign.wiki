@@ -157,7 +157,11 @@ Here are give below few pointes, Which will help in designing the system ..
 
 * > 
 
-   [**OAuth & jwt**](https://www.slideshare.net/alvarosanchezmariscal/stateless-authentication-with-oauth-2-and-jwt-javazone-2015)
+   [**JWT**](https://medium.com/vandium-software/5-easy-steps-to-understanding-json-web-tokens-jwt-1164c0adfcec)
+
+* > 
+
+   [**OAuth2.0 VS jwt**](https://www.slideshare.net/alvarosanchezmariscal/stateless-authentication-with-oauth-2-and-jwt-javazone-2015)
 
 
 
