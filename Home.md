@@ -155,7 +155,10 @@ Here are give below few pointes, Which will help in designing the system ..
 
 * > **MultiThreading, Concurrency, Locks, Synchronisation**
 
-* > **OAuth & jwt**
+* > 
+
+   [**OAuth & jwt**](https://www.slideshare.net/alvarosanchezmariscal/stateless-authentication-with-oauth-2-and-jwt-javazone-2015)
+
 
 
 
