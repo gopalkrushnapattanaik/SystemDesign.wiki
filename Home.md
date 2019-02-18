@@ -183,7 +183,7 @@ Here are give below few pointes, Which will help in designing the system ..
 * [Memcached](https://stackoverflow.com/questions/10558465/memcached-vs-redis)
 * [Redis](https://stackoverflow.com/questions/10558465/memcached-vs-redis)
 * Apache Ignite
-* [Zookeeper] (https://www.slideshare.net/sauravhaloi/introduction-to-apache-zookeeper)
+* [Zookeeper](https://www.slideshare.net/sauravhaloi/introduction-to-apache-zookeeper)
 * Kafka
 * NGINX
 * HAProxy
