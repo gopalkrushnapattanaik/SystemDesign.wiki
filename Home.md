@@ -184,11 +184,11 @@ Here are give below few pointes, Which will help in designing the system ..
 * [Redis](https://stackoverflow.com/questions/10558465/memcached-vs-redis)
 * Apache Ignite
 * [Zookeeper](https://www.slideshare.net/sauravhaloi/introduction-to-apache-zookeeper)
-* Kafka
+* [Kafka](https://kafka.apache.org/intro)
 * NGINX
 * HAProxy
 * Solar/Elastic Search
-* Any BLOB store lie Amazon S3
+* Any BLOB store like Amazon S3
 * Docker 
 * Kubernetes/Mesos
 * Hadoop/Spark
