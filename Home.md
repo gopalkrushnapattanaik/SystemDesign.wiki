@@ -4,6 +4,9 @@ This Repository is a Technology knowledge base targated for preparing technical 
 
 ``` This section contains the pre-reads and concepts which we must know before we go through system design section . This section gives a basic idea on each of these topics and provides links to know more about those concepts if you want to go in depth. ```
 
+
+### [Introduction To Architecting Systems for Scale](https://lethain.com/introduction-to-architecting-systems-for-scale/)
+
 ## System Design Introduction
 
 Here are give below few pointes, Which will help in designing the system ..
@@ -17,6 +20,7 @@ Here are give below few pointes, Which will help in designing the system ..
 * Class
 * Security & Privacy
 * Cost effectiveness
+
 
 ## The Must Read Concepts 
 
