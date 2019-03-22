@@ -206,6 +206,7 @@ Here are give below few pointes, Which will help in designing the system ..
 * Design a Elevator
 * Design a jukebox
 * [Design a Library Management System](https://www.educative.io/collection/page/5668639101419520/5692201761767424/5636470266134528)
+* Design BlackJack Card Game
 
 ## Design Architecture Problems
 
@@ -219,5 +220,6 @@ Here are give below few pointes, Which will help in designing the system ..
 * [Design Cricinfo](https://imgur.com/a/VbLE7vE)
 * Design Netflix
 * [Design Uber](https://imgur.com/a/c1Nkuvf)
+* [Design a Storage Service like Amazon S3](How-would-you-design-a-cloud-storage-service-like-Amazons-S3)
 
 ## For More refer the link https://github.com/donnemartin/system-design-primer#index-of-system-design-topics
