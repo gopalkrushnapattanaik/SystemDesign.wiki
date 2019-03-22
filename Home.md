@@ -7,6 +7,8 @@ This Repository is a Technology knowledge base targated for preparing technical 
 
 ### [Introduction To Architecting Systems for Scale](https://lethain.com/introduction-to-architecting-systems-for-scale/)
 
+### [**Architecting Cloud Based Solution**](https://docs.microsoft.com/en-us/azure/architecture)
+
 ## System Design Introduction
 
 Here are give below few pointes, Which will help in designing the system ..
