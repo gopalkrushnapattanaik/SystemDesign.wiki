@@ -179,7 +179,7 @@ Here are give below few pointes, Which will help in designing the system ..
 
 
 **************
-
+https://www.magalix.com/blog/kubernetes-101-concepts-and-why-it-matters
 
 ### Few More Topics 
 
