@@ -206,7 +206,7 @@ https://www.magalix.com/blog/kubernetes-101-concepts-and-why-it-matters
 * [OOAD /Class Diagram](https://www.educative.io/collection/page/5668639101419520/5692201761767424/6235413119238144)
 * [Design a Parking lot](https://www.educative.io/collection/page/5668639101419520/5692201761767424/5770234338213888)
 * Design a Elevator
-* Design a jukebox
+* [Design a jukebox](https://careercup.com/question?id=5705431074734080)
 * [Design a Library Management System](https://www.educative.io/collection/page/5668639101419520/5692201761767424/5636470266134528)
 * Design BlackJack Card Game
 
