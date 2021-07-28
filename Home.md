@@ -212,7 +212,7 @@ https://www.magalix.com/blog/kubernetes-101-concepts-and-why-it-matters
 
 ## Design Architecture Problems
 
-* [Design a URL shortener](https://github.com/donnemartin/system-design-primer/blob/master/solutions/system_design/pastebin/README.md)
+* [Design a URL shortener](https://www.educative.io/courses/grokking-the-system-design-interview/m2ygV4E81AR)
 * [Design a Google search Auto Type](https://www.youtube.com/watch?v=xrYTjaK5QVM)
 * [Design Twitter](https://github.com/donnemartin/system-design-primer/blob/master/solutions/system_design/twitter/README.md)
 * [Design Instagram](https://www.educative.io/collection/page/5668639101419520/5649050225344512/5673385510043648)
