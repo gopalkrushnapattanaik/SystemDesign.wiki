@@ -209,6 +209,7 @@ https://www.magalix.com/blog/kubernetes-101-concepts-and-why-it-matters
 * [Design a jukebox](https://careercup.com/question?id=5705431074734080)
 * [Design a Library Management System](https://www.educative.io/collection/page/5668639101419520/5692201761767424/5636470266134528)
 * Design BlackJack Card Game
+* [Design CricInfo](https://github.com/tssovi/grokking-the-object-oriented-design-interview/blob/master/object-oriented-design-case-studies/design-cricinfo.md)
 
 ## Design Architecture Problems
 
