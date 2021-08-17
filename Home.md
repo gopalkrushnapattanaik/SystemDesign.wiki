@@ -211,7 +211,7 @@ https://www.magalix.com/blog/kubernetes-101-concepts-and-why-it-matters
 * Design BlackJack Card Game
 * [Design CricInfo](https://github.com/tssovi/grokking-the-object-oriented-design-interview/blob/master/object-oriented-design-case-studies/design-cricinfo.md)
 * [Design a Car Rental System](https://github.com/tssovi/grokking-the-object-oriented-design-interview/blob/master/object-oriented-design-case-studies/design-a-car-rental-system.md)
-* More OOAD Case studies : [https://github.com/tssovi/grokking-the-object-oriented-design-interview]
+* [More OOAD Case studies] : (https://github.com/tssovi/grokking-the-object-oriented-design-interview)
 
 ## Design Architecture Problems
 
