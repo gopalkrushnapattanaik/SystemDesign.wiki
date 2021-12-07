@@ -199,6 +199,9 @@ https://www.magalix.com/blog/kubernetes-101-concepts-and-why-it-matters
 * Kubernetes/Mesos
 * Hadoop/Spark
 * HDFS
+* [SSO](https://www.onelogin.com/learn/how-single-sign-on-works)
+* [OAuth2](https://www.pingidentity.com/en/resources/client-library/articles/oauth.html)
+* [OpenId](https://www.pingidentity.com/en/resources/client-library/articles/openid-connect.html)
 
 
 ### Object Oriented Design Problems
